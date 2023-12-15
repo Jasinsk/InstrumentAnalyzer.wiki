@@ -20,6 +20,16 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 | Inharmonicity                |      ✅      |     ❌     |   ❌    |
 | Noisiness                    |      ✅      |     ❌     |   ❌    |
 | Odd - Even Ratio             |      ✅      |     ❌     |   ❌    |
+| Roughness                    |      ✅      |     ❌     |   ❌    |
+| Loudness                     |      ✅      |     ❌     |   ❌    |
+| Tuning                       |      ✅      |     ❌     |   ❌    |
+| Zero Crossing Rate           |      ✅      |     ❌     |   ❌    |
+| RMS                         |      ✅      |     ❌     |   ❌    |
+| Entropy                      |      ✅      |     ❌     |   ❌    |
+| Temporal Centroid            |      ✅      |     ❌     |   ❌    |
+| Logarithm of Attack Time      |      ✅      |     ❌     |   ❌    |
+| Decay Time                   |      ✅      |     ❌     |   ❌    |
+| MFCC                         |      ✅      |     ❌     |   ❌    |
 
 
 ## Parameter Descriptions
@@ -38,3 +48,13 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 ### Inharmonicity
 ### Noisiness
 ### Odd - Even Ratio
+### Roughness
+### Loudness
+### Tuning
+### Zero Crossing Rate
+### RMS
+### Entropy
+### Temporal Centroid
+### Logarithm of Attack Time
+### Decay Time
+### MFCC

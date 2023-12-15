@@ -4,9 +4,10 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 | Function                   | Implemented | Validated | Source |
 |-----------------------------|:-----------:|:---------:|:------:|
 | Spectrum Drawing             |      ✅      |     ✅     |   ❌    |
-| Fundumental Frequency Finding             |      ✅      |    ❌      |   ❌    |
+| Fundumental Frequency Finding             |      ✅      |    ⚠️      |   ❌    
+| Amplitude Envelope Determining  |      ✅      |     ❌     |   ❌    |
 | Spectral Centroid            |      ✅      |     ✅     |   ❌    |
-| f0 Normalized Spectral Centroid |    ✅      |     ❌     |   ❌    |
+| f0 Normalized Spectral Centroid |    ✅      |     ✅     |   ❌    |
 | Spectral Rolloff             |      ✅      |     ❌     |   ❌    |
 | Spectral Bandwidth           |      ✅      |     ❌     |   ❌    |
 | Spectral Spread              |      ✅      |     ❌     |   ❌    |
@@ -17,19 +18,19 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 | Tristimulus 1               |      ✅      |     ❌     |   ❌    |
 | Tristimulus 2               |      ✅      |     ❌     |   ❌    |
 | Tristimulus 3               |      ✅      |     ❌     |   ❌    |
-| Inharmonicity                |      ✅      |     ❌     |   ❌    |
+| Inharmonicity                |      ✅      |     ✅     |   ❌    |
 | Noisiness                    |      ✅      |     ❌     |   ❌    |
 | Odd - Even Ratio             |      ✅      |     ❌     |   ❌    |
 | Roughness                    |      ✅      |     ❌     |   ❌    |
-| Loudness                     |      ✅      |     ❌     |   ❌    |
-| Tuning                       |      ✅      |     ❌     |   ❌    |
-| Zero Crossing Rate           |      ✅      |     ❌     |   ❌    |
-| RMS                         |      ✅      |     ❌     |   ❌    |
-| Entropy                      |      ✅      |     ❌     |   ❌    |
-| Temporal Centroid            |      ✅      |     ❌     |   ❌    |
-| Logarithm of Attack Time      |      ✅      |     ❌     |   ❌    |
-| Decay Time                   |      ✅      |     ❌     |   ❌    |
-| MFCC                         |      ✅      |     ❌     |   ❌    |
+| Loudness                     |      ✅      |     ✅     |   ❌    |
+| Tuning                       |      ✅      |     ⚠️     |   ❌    |
+| Zero Crossing Rate           |      ✅      |     ✅     |   ❌    |
+| RMS                         |      ✅      |     ✅     |   ❌    |
+| Entropy                      |      ✅      |     ✅     |   ❌    |
+| Temporal Centroid            |      ✅      |     ⚠️     |   ❌    |
+| Logarithm of Attack Time      |      ✅      |     ⚠️     |   ❌    |
+| Decay Time                   |      ✅      |     ⚠️     |   ❌    |
+| MFCC                         |      ✅      |     ✅     |   ❌    |
 
 
 ## Parameter Descriptions

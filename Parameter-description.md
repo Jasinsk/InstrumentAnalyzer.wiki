@@ -4,6 +4,7 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 | Function                   | Implemented | Validated | Source |
 |-----------------------------|:-----------:|:---------:|:------:|
 | Spectrum Drawing             |      ✅      |     ✅     |   ❌    |
+| Fundumental Frequency Finding             |      ✅      |    ❌      |   ❌    |
 | Spectral Centroid            |      ✅      |     ✅     |   ❌    |
 | f0 Normalized Spectral Centroid |    ✅      |     ❌     |   ❌    |
 | Spectral Rolloff             |      ✅      |     ❌     |   ❌    |

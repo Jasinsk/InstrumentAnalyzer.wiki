@@ -3,34 +3,35 @@ This pages goes through all the parameters calculated within InstrumentAnalyzer 
 
 | Function                   | Implemented | Validated | Source |
 |-----------------------------|:-----------:|:---------:|:------:|
-| Spectrum Drawing             |      ✅      |     ✅     |   ❌    |
-| Fundumental Frequency Finding             |      ✅      |    ⚠️      |   ❌    
-| Amplitude Envelope Determining  |      ✅      |     ❌     |   ❌    |
-| Spectral Centroid            |      ✅      |     ✅     |   ❌    |
-| f0 Normalized Spectral Centroid |    ✅      |     ✅     |   ❌    |
-| Spectral Rolloff             |      ✅      |     ❌     |   ❌    |
-| Spectral Bandwidth           |      ✅      |     ❌     |   ❌    |
-| Spectral Spread              |      ✅      |     ❌     |   ❌    |
-| Spectral Flux                |      ✅      |     ❌     |   ❌    |
-| Spectral Irregularity        |      ✅      |     ❌     |   ❌    |
-| High Energy - Low Energy     |      ✅      |     ❌     |   ❌    |
-| SubBand Spectral Flux        |      ✅      |     ❌     |   ❌    |
-| Tristimulus 1               |      ✅      |     ❌     |   ❌    |
-| Tristimulus 2               |      ✅      |     ❌     |   ❌    |
-| Tristimulus 3               |      ✅      |     ❌     |   ❌    |
-| Inharmonicity                |      ✅      |     ✅     |   ❌    |
-| Noisiness                    |      ✅      |     ❌     |   ❌    |
-| Odd - Even Ratio             |      ✅      |     ❌     |   ❌    |
-| Roughness                    |      ✅      |     ❌     |   ❌    |
-| Loudness                     |      ✅      |     ✅     |   ❌    |
-| Tuning                       |      ✅      |     ⚠️     |   ❌    |
-| Zero Crossing Rate           |      ✅      |     ✅     |   ❌    |
-| RMS                         |      ✅      |     ✅     |   ❌    |
-| Entropy                      |      ✅      |     ✅     |   ❌    |
-| Temporal Centroid            |      ✅      |     ⚠️     |   ❌    |
-| Logarithm of Attack Time      |      ✅      |     ⚠️     |   ❌    |
-| Decay Time                   |      ✅      |     ⚠️     |   ❌    |
-| MFCC                         |      ✅      |     ✅     |   ❌    |
+| Spectrum Drawing             |      ✅      |     ✅     |   ❔    |
+| Fundumental Frequency Finding             |      ✅      |    ⚠️      |   ❔    |
+| Amplitude Envelope Determining  |      ✅      |     ❌     |   ❔    |
+| Spectral Centroid            |      ✅      |     ✅     |   ❔    |
+| f0 Normalized Spectral Centroid |    ✅      |     ✅     |   ❔    |
+| Spectral Rolloff             |      ✅      |     ❌     |   ❔    |
+| Spectral Bandwidth           |      ✅      |     ❌     |   ❔    |
+| Spectral Spread              |      ✅      |     ❌     |   ❔    |
+| Spectral Flux                |      ✅      |     ❌     |   ❔    |
+| Spectral Irregularity        |      ✅      |     ❌     |   ❔    |
+| High Energy - Low Energy     |      ✅      |     ❌     |   ❔    |
+| SubBand Spectral Flux        |      ✅      |     ❌     |   ❔    |
+| Tristimulus 1               |      ✅      |     ❌     |   ❔    |
+| Tristimulus 2               |      ✅      |     ❌     |   ❔    |
+| Tristimulus 3               |      ✅      |     ❌     |   ❔    |
+| Inharmonicity                |      ✅      |     ✅     |   ❔    |
+| Noisiness                    |      ✅      |     ❌     |   ❔    |
+| Odd - Even Ratio             |      ✅      |     ❌     |   ❔    |
+| Roughness                    |      ✅      |     ❌     |   ❔    |
+| Loudness                     |      ✅      |     ✅     |   ❔    |
+| Tuning                       |      ✅      |     ⚠️     |   ❔    |
+| Zero Crossing Rate           |      ✅      |     ✅     |   ❔    |
+| RMS                         |      ✅      |     ✅     |   ❔    |
+| Entropy                      |      ✅      |     ✅     |   ❔    |
+| Temporal Centroid            |      ✅      |     ⚠️     |   ❔    |
+| Logarithm of Attack Time      |      ✅      |     ⚠️     |   ❔    |
+| Decay Time                   |      ✅      |     ⚠️     |   ❔    |
+| MFCC                         |      ✅      |     ✅     |   ❔    |
+
 
 
 ## Parameter Descriptions
